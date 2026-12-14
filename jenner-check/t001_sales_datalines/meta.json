@@ -1,0 +1,1 @@
+{"bundle":"t001_sales_datalines","source_file":"SAS Program.sas","source_blob_sha":"bf7ad3240251f1c514604897f557ac3320491f1a","source_commit":"b81cb7ae3184ea6bb6995a3b7f83220500d228c1","notes":"DATA step building WORK.SALES from inline datalines, byte-identical to the upstream script minus the leading 'proc setinit' line (licence probe)."}
